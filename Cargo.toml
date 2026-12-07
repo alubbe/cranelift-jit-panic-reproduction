@@ -1,0 +1,15 @@
+[package]
+name = "cranelift-jit-panic-reproduction"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+cranelift-codegen = "=0.135.11"
+cranelift-frontend = "=0.135.11"
+cranelift-jit = "=0.135.11"
+cranelift-module = "=0.135.11"
+cranelift-native = "=0.135.11"
+libc = "0.2"
+
+# Not part of any surrounding workspace.
+[workspace]
